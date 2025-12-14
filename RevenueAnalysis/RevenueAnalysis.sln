@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevenueAnalysis", "RevenueAnalysis.csproj", "{32E3F3F6-3425-4E8A-8C4B-29E36B958C5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Data", "..\Data\Data.csproj", "{E2D3546A-2493-4CFB-B25C-E68F27406C22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dto", "..\Dto\Dto.csproj", "{23DED2A2-FBAD-4403-B6BF-FBFC166F0D97}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{32E3F3F6-3425-4E8A-8C4B-29E36B958C5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32E3F3F6-3425-4E8A-8C4B-29E36B958C5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32E3F3F6-3425-4E8A-8C4B-29E36B958C5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32E3F3F6-3425-4E8A-8C4B-29E36B958C5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2D3546A-2493-4CFB-B25C-E68F27406C22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2D3546A-2493-4CFB-B25C-E68F27406C22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2D3546A-2493-4CFB-B25C-E68F27406C22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2D3546A-2493-4CFB-B25C-E68F27406C22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23DED2A2-FBAD-4403-B6BF-FBFC166F0D97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23DED2A2-FBAD-4403-B6BF-FBFC166F0D97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23DED2A2-FBAD-4403-B6BF-FBFC166F0D97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23DED2A2-FBAD-4403-B6BF-FBFC166F0D97}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {26B65BEE-8153-43F0-9DB5-080F12AD9DF8}
+	EndGlobalSection
+EndGlobal
